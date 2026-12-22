@@ -19,15 +19,23 @@ Features
 - 📚 Resources and useful information
 - 📱 Responsive design
 
-Technology
+Technology Stack
 
-This project uses web technologies to deliver an accessible and responsive website.
+The website is built using:
 
-Update this section with the actual technologies and frameworks used in the repository.
+- HTML5 – Website structure and content.
+- CSS3 – Styling, layouts and responsive design.
+- Vanilla JavaScript – Interactive features and dynamic content.
+- JSON – Structured website data.
+- AOS – Scroll-based animations.
+- Google Sheets – Dynamic announcement integration.
+- Google Fonts – Typography.
 
 Deployment
 
-The website is deployed using "Vercel" (https://vercel.com/).
+Hosted and deployed using Vercel.
+
+Live Website: https://rrgchamirpur.vercel.app/
 
 Contributing
 
